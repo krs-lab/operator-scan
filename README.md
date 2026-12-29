@@ -69,7 +69,32 @@ done
 CGTCAACNNNNNGTTGACG
 ```
 
+**scan** genome for motif hits 
 
+```bash
+# activate python env containing req packages 
+source /home/visnu/venvPyAnalysis/bin/activate
+
+# scan for op motif 
+python3 3_scan_motif.py genomes_dir/ > clpc2_op_hits.tsv
+```
+
+**map** motif hits on genome
+
+```bash 
+# mapping 
+python3 4_map_hits_v3.py clpc2_op_hits.tsv annotation_spp.gff > ./output/location/mapped_hits_spp.tsv
+
+# plotting hits 
+python3 4.1_plot_hits_mapped_v2.py -mm 2 dir/w/mapped_hits_spp.tsv annotation_spp.gff
+```
+
+**control** with scrambled motif seq 
+
+```bash 
+# scramble motif seq 
+python3 5_motif_scrambler_v0.py CGTCAACNNNNNGTTGACG
+```
 
 
 ## 2. Run on :white_check_mark:
@@ -79,5 +104,5 @@ CGTCAACNNNNNGTTGACG
 | Local machine | Linux mint 22 LTS |  |
 
 
-## 3. References :white_check_mark:
+## 3. References 
 
