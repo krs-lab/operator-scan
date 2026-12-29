@@ -1,10 +1,6 @@
 # operator-scan
 Script to find similar operator sequences in genome space
 
-# Operator scan 
-
-jashjash 
-
 - **Author:** Visnu
 - **Lab / PI:** Schmitz Lab/ Karl Schmitz
 - **Status:** in-progress
@@ -14,8 +10,8 @@ jashjash
 
 ## 0. To do :white_check_mark:
 
-- [ ] Get Mtb H37Rv & Msm mc^2 155 genomes + gene annotations from NCBI
-- [ ] Get sequence motif 
+- [x] Get Mtb H37Rv & Msm mc^2 155 genomes + gene annotations from NCBI
+- [x] Get sequence motif 
 - [ ] Search both strands of each genome, allowing 0, 1, 2 mm (mismatch)
 - [ ] Map hits in -300 to +10 window
 - [ ] Control: Scramble motif, scan, and map to compare 
@@ -52,6 +48,7 @@ datasets --version
 # get genome 
 mkdir -p genomes
 cd genomes
+conda activate ncbi # if not activated already
 bash 1_download_genomes.sh
 
 # check genome 
@@ -64,6 +61,15 @@ for ACC in GCF_000195955.2 GCF_000015005.1; do
 done
 
 ```
+
+**motif** seq grabbed from Anderson et al. 2026 bioRxiv 
+
+```bash
+# operator seq motif 
+CGTCAACNNNNNGTTGACG
+```
+
+
 
 
 ## 2. Run on :white_check_mark:
