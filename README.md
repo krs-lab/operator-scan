@@ -94,6 +94,9 @@ python3 4.1_plot_hits_mapped_v2.py -mm 2 dir/w/mapped_hits_spp.tsv annotation_sp
 ```bash 
 # scramble motif seq 
 python3 5_motif_scrambler_v0.py CGTCAACNNNNNGTTGACG
+
+# scan for hits 
+python3 3.0_scan_motif_v2.py genomes/ -scr dir/w/scr_motifs.tsv -mode numpy > scr_op_hits.tsv
 ```
 
 
