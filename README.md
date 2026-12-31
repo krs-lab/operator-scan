@@ -97,6 +97,11 @@ python3 5_motif_scrambler_v0.py CGTCAACNNNNNGTTGACG
 
 # scan for hits 
 python3 3.0_scan_motif_v2.py genomes/ -scr dir/w/scr_motifs.tsv -mode numpy > scr_op_hits.tsv
+
+# map hits 
+
+# plot mapped hits 
+
 ```
 
 
