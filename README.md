@@ -99,9 +99,13 @@ python3 5_motif_scrambler_v0.py CGTCAACNNNNNGTTGACG
 python3 3.0_scan_motif_v2.py genomes/ -scr dir/w/scr_motifs.tsv -mode numpy > scr_op_hits.tsv
 
 # map hits 
+python3 4.0_map_hits_v4.py -real MOTIFsTRING real_hits.tsv gene_anno_spp.gff > destination/mapped_hits_spp.tsv
+	# real 
+python3 4.0_map_hits_v4.py -scr dir/scr_motifs.tsv scr_hits.tsv gene_anno_spp.gff > dest/mapped_scr_hits_spp.tsv
+	# scr
 
-# plot mapped hits 
-
+# plot mapped hits: real + scr 
+python3 4.1_plot_hits_mapped_v5.py -real-map dir/mmapped_hits_spp.tsv -scr-map dir/mapped_scr_hits_spp.tsv -mm 2 gene_anno_spp.gff
 ```
 
 
